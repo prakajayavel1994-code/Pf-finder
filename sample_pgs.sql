@@ -1,0 +1,22 @@
+-- Insert sample PG data for Bangalore
+INSERT INTO pg_property (name, address, latitude, longitude, contact_number, phone, email, price, owner_id) VALUES
+('Nest Hostel - Koramangala', 'Koramangala, Bangalore', 12.9352, 77.6245, '9876543210', '9876543210', 'nest@example.com', 8000, 1),
+('The Travelers Hostel', '5th Block, Koramangala', 12.9345, 77.6250, '9876543211', '9876543211', 'travelers@example.com', 7500, 1),
+('Home Sweet Home PG', 'Indiranagar, Bangalore', 12.9716, 77.6412, '9876543212', '9876543212', 'homesweethome@example.com', 9000, 1),
+('Blue Paradise Guest House', 'Whitefield, Bangalore', 12.9698, 77.7499, '9876543213', '9876543213', 'blueparadise@example.com', 8500, 1),
+('Cozy Corner Hostel', 'Madiwala, Bangalore', 12.9352, 77.6245, '9876543214', '9876543214', 'cozycorner@example.com', 7800, 1),
+('Green Valley PG', 'Marathahalli, Bangalore', 13.0012, 77.6900, '9876543215', '9876543215', 'greenvalley@example.com', 8200, 1),
+('Comfort Inn Hostel', 'JP Nagar, Bangalore', 12.9352, 77.5945, '9876543216', '9876543216', 'comfortinn@example.com', 7500, 1),
+('Royal Heritage PG', 'Chemleys Point, Bangalore', 12.9590, 77.5700, '9876543217', '9876543217', 'royalheritage@example.com', 9500, 1),
+('Silver Spring Guest House', 'Begur, Bangalore', 12.8989, 77.6245, '9876543218', '9876543218', 'silverspring@example.com', 8000, 1),
+('Sunshine Hostel', 'Electronics City, Bangalore', 12.8353, 77.6753, '9876543219', '9876543219', 'sunshine@example.com', 7200, 1),
+('Peace Valley PG', 'Ramamurthy Nagar, Bangalore', 13.0098, 77.6343, '9876543220', '9876543220', 'peacevalley@example.com', 8100, 1),
+('Harmony Hostel', 'Jarihanal, Bangalore', 13.0212, 77.7060, '9876543221', '9876543221', 'harmony@example.com', 7900, 1),
+('Campus Hub Hostel', 'Yeshwanthpur, Bangalore', 13.0340, 77.5700, '9876543222', '9876543222', 'campushub@example.com', 7800, 1),
+('Gold Guest House', 'Vijayanagar, Bangalore', 12.9761, 77.5749, '9876543223', '9876543223', 'goldguest@example.com', 8700, 1),
+('Sweet Dreams PG', 'Malleswaram, Bangalore', 13.0010, 77.5745, '9876543224', '9876543224', 'sweetdreams@example.com', 9200, 1),
+('Urban Stay Hostel', 'Frazer Town, Bangalore', 13.0011, 77.6100, '9876543225', '9876543225', 'urbanstay@example.com', 8400, 1),
+('Mountain View PG', 'Yelahanka, Bangalore', 13.1169, 77.6024, '9876543226', '9876543226', 'mountainview@example.com', 8300, 1),
+('Ocean Breeze Hostel', 'Sarjapur, Bangalore', 12.8267, 77.6700, '9876543227', '9876543227', 'oceanbreeze@example.com', 7600, 1),
+('Star Comfort Guest House', 'Tumkur Road, Bangalore', 13.1239, 77.5500, '9876543228', '9876543228', 'starcomfort@example.com', 8000, 1),
+('Paradise Inn PG', 'Banasawadi, Bangalore', 13.0448, 77.6200, '9876543229', '9876543229', 'paradiseinn@example.com', 8600, 1);

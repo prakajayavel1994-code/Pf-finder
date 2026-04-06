@@ -1,0 +1,28 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.3)
+
+2026-04-06T10:27:02.138+05:30  INFO 24336 --- [           main] com.pgfinder.PgFinderApplication         : Starting PgFinderApplication using Java 26 with PID 24336 (D:\PG Finder\target\pgfinder-1.0.0.jar started by srhyt in D:\PG Finder)
+2026-04-06T10:27:02.146+05:30  INFO 24336 --- [           main] com.pgfinder.PgFinderApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-04-06T10:27:04.866+05:30  INFO 24336 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-06T10:27:05.092+05:30  INFO 24336 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 193 ms. Found 3 JPA repository interfaces.
+2026-04-06T10:27:09.353+05:30  INFO 24336 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-06T10:27:09.468+05:30  INFO 24336 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-06T10:27:09.469+05:30  INFO 24336 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-06T10:27:09.654+05:30  INFO 24336 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-06T10:27:09.658+05:30  INFO 24336 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7347 ms
+2026-04-06T10:27:17.729+05:30  INFO 24336 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-06T10:27:18.210+05:30  INFO 24336 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-06T10:27:18.576+05:30  INFO 24336 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-06T10:27:20.572+05:30  INFO 24336 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-06T10:27:22.772+05:30  INFO 24336 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-06T10:27:22.778+05:30  INFO 24336 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-06T10:27:24.017+05:30  WARN 24336 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-06T10:27:27.645+05:30  INFO 24336 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5364b481, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@62ec4146, org.springframework.security.web.context.SecurityContextHolderFilter@6560f387, org.springframework.security.web.header.HeaderWriterFilter@47bfde21, org.springframework.web.filter.CorsFilter@362e709e, org.springframework.security.web.authentication.logout.LogoutFilter@1bed61d2, com.pgfinder.security.JwtAuthenticationFilter@7135e8cd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5315210d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3f5f79d8, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@b0c4905, org.springframework.security.web.session.SessionManagementFilter@45494046, org.springframework.security.web.access.ExceptionTranslationFilter@18cb4ed1, org.springframework.security.web.access.intercept.AuthorizationFilter@444ebefd]
+2026-04-06T10:27:31.284+05:30  INFO 24336 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-06T10:27:31.414+05:30  INFO 24336 --- [           main] com.pgfinder.PgFinderApplication         : Started PgFinderApplication in 29.986 seconds (process running for 31.635)
